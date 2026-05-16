@@ -1,0 +1,1 @@
+print("Use the full bot code from the canvas document: telegram_key_shop_bot.py")
